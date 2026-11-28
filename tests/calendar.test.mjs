@@ -81,7 +81,7 @@ test('Star Trek Arena Direct export includes its reviewed November 23 cutoff and
   assert.match(calendar, /Match structure: BO1/);
   assert.match(calendar, /Entry cost: 8\\,000 gems/);
   assert.match(calendar, /SUMMARY:Arena Direct - Magic: The Gathering \| Star Trek Sealed\r\n/);
-  assert.match(calendar, /Matches in progress may finish/);
+  assert.match(calendar, /Matches in progress could finish/);
 });
 
 test('Star Trek Contender exports exact cross-year deadlines and the reviewed entry options', () => {
@@ -92,7 +92,23 @@ test('Star Trek Contender exports exact cross-year deadlines and the reviewed en
   assert.match(calendar, /Entry closes: Feb 2\\, 2027\\, 4:00 PM UTC/);
   assert.match(calendar, /Entry cost: 3\\,000 gems \/ 20\\,000 gold/);
   assert.match(calendar, /February 1 summary heading/);
-  assert.match(calendar, /URL:https:\/\/magic.wizards.com\/en\/news\/mtg-arena\/announcements-november-16-2026\r\n/);
+  assert.match(calendar, /URL:https:\/\/magic.wizards.com\/en\/news\/mtg-arena\/announcements-november-23-2026\r\n/);
+});
+
+test('December Direct and both Limited Qualifier drafts export distinct exact deadlines', () => {
+  for (const [id, start, end, cutoff] of [
+    ['direct-trk-play', '20261204T160000Z', '20261214T190000Z', /Dec 14\\, 2026\\, 4:00 PM UTC/],
+    ['limited-qualifier-4', '20261127T160000Z', '20261130T160000Z', /Nov 30\\, 2026\\, 1:00 PM UTC/],
+    ['limited-qualifier-4-draft-2', '20261127T160000Z', '20261130T190000Z', /Nov 30\\, 2026\\, 4:00 PM UTC/]
+  ]) {
+    const event = data.events.find(event => event.id === id);
+    const calendar = unfold(createCalendar(event, data.sources[event.sources[0]].url, now));
+    assert.ok(calendar.includes(`DTSTART:${start}\r\n`));
+    assert.ok(calendar.includes(`DTEND:${end}\r\n`));
+    assert.match(calendar, cutoff);
+    assert.match(calendar, /Match structure: BO1/);
+    assert.ok(calendar.includes(`UID:${id}@`));
+  }
 });
 
 test('text escaping, UTF-8 folding, and CRLF endings preserve content without injected properties', () => {

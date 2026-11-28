@@ -131,9 +131,9 @@ test('competitive filter combines with format and search without promoting confl
   assert.equal(groups.upcoming.some(event => event.id === 'quick-aetherdrift'), false);
   assert.deepEqual(groups.conflicts.map(event => event.id), ['contender']);
   const limited = groupEvents(data.events, { category: 'limited', search: 'sealed', competitive: true }, now);
-  assert.deepEqual(limited.upcoming.map(event => event.id), ['direct-fra', 'play-in-bonus', 'direct-eoe', 'direct-trk-collector', 'play-in-bo1-nov', 'play-in-bo3-nov', 'weekend-nov', 'play-in-bonus-jan']);
+  assert.deepEqual(limited.upcoming.map(event => event.id), ['direct-fra', 'play-in-bonus', 'direct-eoe', 'direct-trk-collector', 'play-in-bo1-nov', 'play-in-bo3-nov', 'weekend-nov', 'direct-trk-play', 'play-in-bonus-jan']);
   assert.deepEqual(limited.conflicts.map(event => event.id), []);
-  assert.equal(Object.values(groupEvents(data.events, filters, now)).flat().length, 94);
+  assert.equal(Object.values(groupEvents(data.events, filters, now)).flat().length, 95);
 });
 
 test('Reality Fracture Pick-Two stays discoverable after November 9 without inventing exact times', () => {
@@ -169,7 +169,7 @@ test('extended Premier Draft remains scheduled after the older end date and Nove
   assert.equal(eventStatus(premier, new Date('2026-12-03T20:00:00Z')), 'expired');
   const groups = groupEvents(data.events, { category: 'limited', search: 'star trek', competitive: true }, new Date('2026-11-14T20:00:00Z'));
   assert.deepEqual(groups.current.map(event => event.id), ['direct-trk-collector', 'play-in-bo1-nov']);
-  assert.deepEqual(groups.upcoming.map(event => event.id), ['play-in-bo3-nov', 'weekend-nov', 'contender-trk-season', 'direct-trk-play', 'limited-championship-jan', 'play-in-bonus-jan']);
+  assert.deepEqual(groups.upcoming.map(event => event.id), ['play-in-bo3-nov', 'weekend-nov', 'contender-trk-season', 'limited-qualifier-4', 'limited-qualifier-4-draft-2', 'direct-trk-play', 'limited-championship-jan', 'play-in-bonus-jan']);
   assert.equal(groups.conflicts.length, 0);
 });
 
@@ -199,6 +199,36 @@ test('Star Trek Contender uses reviewed deadlines rather than its February 1 sum
   assert.equal(eventStatus(event, new Date('2027-02-02T19:00:00Z')), 'expired');
   assert.match(formatDate(event.entryCloses, 'America/Los_Angeles', true), /Feb 2, 2027, 8:00 AM PST/);
   assert.match(formatDate(event.end, 'America/Los_Angeles', true), /Feb 2, 2027, 11:00 AM PST/);
+  assert.match(event.note, /December 15 instead; this discrepancy is unresolved/);
+});
+
+test('December Star Trek Direct remains open beyond its summary dates and closes at the reviewed PST deadlines', () => {
+  const event = data.events.find(event => event.id === 'direct-trk-play');
+  assert.equal(eventStatus(event, new Date('2026-12-04T15:59:59Z')), 'upcoming');
+  assert.equal(eventStatus(event, new Date('2026-12-04T16:00:00Z')), 'live');
+  assert.equal(eventStatus(event, new Date('2026-12-14T15:59:59Z')), 'live');
+  assert.equal(eventStatus(event, new Date('2026-12-14T16:00:00Z')), 'entry-closed');
+  assert.equal(eventStatus(event, new Date('2026-12-14T19:00:00Z')), 'expired');
+  assert.match(formatDate(event.entryCloses, 'America/Los_Angeles', true), /Dec 14, 2026, 8:00 AM PST/);
+});
+
+test('Limited Qualifier 4 drafts remain separate through their November 30 entry and match cutoffs', () => {
+  const drafts = data.events.filter(event => event.id.startsWith('limited-qualifier-4'));
+  assert.equal(drafts.length, 2);
+  const [first, second] = drafts;
+  for (const draft of drafts) {
+    assert.equal(eventStatus(draft, new Date('2026-11-27T15:59:59Z')), 'upcoming');
+    assert.equal(eventStatus(draft, new Date('2026-11-27T16:00:00Z')), 'live');
+    assert.equal(draft.match, 'BO1');
+    assert.ok(draft.sources.includes('limitedQualifierTerms'));
+  }
+  assert.equal(eventStatus(first, new Date('2026-11-30T13:00:00Z')), 'entry-closed');
+  assert.equal(eventStatus(second, new Date('2026-11-30T13:00:00Z')), 'live');
+  assert.equal(eventStatus(first, new Date('2026-11-30T16:00:00Z')), 'expired');
+  assert.equal(eventStatus(second, new Date('2026-11-30T16:00:00Z')), 'entry-closed');
+  assert.equal(eventStatus(second, new Date('2026-11-30T19:00:00Z')), 'expired');
+  assert.equal(first.cost, '25,000 gold / 5,000 gems');
+  assert.match(second.cost, /token earned in Draft 1/);
 });
 
 test('invalid dates, duplicate IDs, unsafe source URLs, and invalid cutoffs fail explicitly', () => {

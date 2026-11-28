@@ -63,13 +63,13 @@
     },
     "direct": {
       "url": "https://magic.wizards.com/en/news/mtg-arena/arena-direct",
-      "fingerprint": "89cc191ea39246a3cab595819d61412f7b9770151c7426d40f7cd712c8328ff8",
-      "acceptedAt": "2026-11-17T15:23:07.817Z",
+      "fingerprint": "c6917e41862e1026fcada006a8ff03fd8dd534d34cc6042cab7d53b7f7447bb4",
+      "acceptedAt": "2026-11-28T05:13:04.959Z",
       "scheduleDetails": [
-        "Arena Direct for Magic: The Gathering® | Star Trek™, November 13–22",
-        "Arena Direct Event Details: Event open: November 13, 2026, at 8 a.m. Pacific (16:00 UTC)",
-        "Arena Direct Event Details: Signup close: November 23, 2026, at 8 a.m. Pacific (16:00 UTC)",
-        "Arena Direct Event Details: Event end: November 23, 2026, at 11 a.m. Pacific (19:00 UTC)"
+        "Arena Direct for Magic: The Gathering® | Star Trek™, December 4–13",
+        "Arena Direct Event Details: Event open: December 4, 2026, at 8 a.m. Pacific (16:00 UTC)",
+        "Arena Direct Event Details: Signup close: December 14, 2026, at 8 a.m. Pacific (16:00 UTC)",
+        "Arena Direct Event Details: Event end: December 14, 2026, at 11 a.m. Pacific (19:00 UTC)"
       ],
       "detailsTruncated": false
     },
@@ -93,13 +93,13 @@
     },
     "news": {
       "url": "https://magic.wizards.com/en/news/mtg-arena",
-      "fingerprint": "139e3d05183703a7b39db4dfa0d89438365d4be364af4348b7371874ef6ec5f1",
-      "acceptedAt": "2026-11-17T15:23:07.817Z",
+      "fingerprint": "476b1c3902871439fc75c79a2cedf978c8c85d10c7b94fc1ed5b1b4f981c7659",
+      "acceptedAt": "2026-11-28T05:13:04.959Z",
       "links": [
         "https://magic.wizards.com/en/news/mtg-arena/announcements-november-16-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-november-2-2026",
+        "https://magic.wizards.com/en/news/mtg-arena/announcements-november-23-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-november-9-2026",
-        "https://magic.wizards.com/en/news/mtg-arena/announcements-october-19-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-october-26-2026",
         "https://magic.wizards.com/en/news/mtg-arena/arena-direct",
         "https://magic.wizards.com/en/news/mtg-arena/ranked-season",
@@ -137,28 +137,28 @@
     },
     "directTerms": {
       "url": "https://magic.wizards.com/en/news/mtg-arena/arena-direct-terms-and-conditions",
-      "fingerprint": "fe8b911e381b9b3232fce627fb83e685e28cb19ece86b7d86d076e9fd9ef0d58",
-      "acceptedAt": "2026-11-17T15:23:07.817Z",
+      "fingerprint": "d1c36015e468956b90bb8bc6a133b53f311abcc020a163c7f1538f5d1d2093b3",
+      "acceptedAt": "2026-11-28T05:13:04.959Z",
       "scheduleDetails": [
-        "Arena Direct for Magic: The Gathering® | Star Trek™ Collector Booster Boxes (November 13–22)",
-        "Arena Direct for Magic: The Gathering® | Star Trek™ Collector Booster Boxes (November 13–22): Start : November 13, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Arena Direct for Magic: The Gathering® | Star Trek™ Collector Booster Boxes (November 13–22): Signups End : November 23, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Arena Direct for Magic: The Gathering® | Star Trek™ Collector Booster Boxes (November 13–22): Event End : November 23, 2026, at 11 a.m. Pacific / 19:00 UTC",
-        "Arena Direct for Edge of Eternities Play Booster Boxes (November 6–8)",
-        "Arena Direct for Edge of Eternities Play Booster Boxes (November 6–8): Start : November 6, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Arena Direct for Edge of Eternities Play Booster Boxes (November 6–8): Signups End : November 9, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Arena Direct for Edge of Eternities Play Booster Boxes (November 6–8): Event End : November 9, 2026, at 11 a.m. Pacific / 19:00 UTC",
-        "Reality Fracture Sealed (October 23–November 1)",
-        "Reality Fracture Sealed (October 23–November 1): Start : October 23, 2026, at 8 a.m. Pacific / 15:00 UTC",
-        "Reality Fracture Sealed (October 23–November 1): Signups End : November 2, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Reality Fracture Sealed (October 23–November 1): Event End : November 2, 2026, at 11 a.m. Pacific / 19:00 UTC"
+        "Arena Direct for Magic: The Gathering® | Star Trek™ Play Booster Boxes (December 4–13)",
+        "Arena Direct for Magic: The Gathering® | Star Trek™ Play Booster Boxes (December 4–13): Start : December 4, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Arena Direct for Magic: The Gathering® | Star Trek™ Play Booster Boxes (December 4–13): Signups End : December 14, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Arena Direct for Magic: The Gathering® | Star Trek™ Play Booster Boxes (December 4–13): Event End : December 14, 2026, at 11 a.m. Pacific / 19:00 UTC",
+        "Magic: The Gathering® | Star Trek™ Sealed (November 13–22)",
+        "Magic: The Gathering® | Star Trek™ Sealed (November 13–22): Start : November 13, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Magic: The Gathering® | Star Trek™ Sealed (November 13–22): Signups End : November 23, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Magic: The Gathering® | Star Trek™ Sealed (November 13–22): Event End : November 23, 2026, at 11 a.m. Pacific / 19:00 UTC",
+        "Edge of Eternities Sealed (November 6–8)",
+        "Edge of Eternities Sealed (November 6–8): Start : November 6, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Edge of Eternities Sealed (November 6–8): Signups End : November 9, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Edge of Eternities Sealed (November 6–8): Event End : November 9, 2026, at 11 a.m. Pacific / 19:00 UTC"
       ],
       "detailsTruncated": true
     },
     "starTrek": {
       "url": "https://magic.wizards.com/en/news/mtg-arena/star-trek-event-schedule",
-      "fingerprint": "82883e016bc61d7cc0c7420730527c7bce0650aee2b5d3b90f960997ab8607fd",
-      "acceptedAt": "2026-11-17T15:23:07.817Z",
+      "fingerprint": "1f1248ecc31bf35307da168fe2141fdd6f1c5a3dc7bf14717ebe28494d2a12c8",
+      "acceptedAt": "2026-11-28T05:13:04.959Z",
       "scheduleDetails": [
         "Premier Draft: November 10–February 2: Magic: The Gathering | Star Trek",
         "Premier Draft: November 10–December 2: Reality Fracture",
@@ -208,8 +208,8 @@
     },
     "rankedSeason": {
       "url": "https://magic.wizards.com/en/news/mtg-arena/ranked-season",
-      "fingerprint": "864bf26dc564877bb329b675770312c613cdd7cdd7c30205180105566a9bcf81",
-      "acceptedAt": "2026-11-17T15:23:07.817Z",
+      "fingerprint": "d5d4e22209365cc8e48a43c56c34e4ecb6b3f45ac85521411ef7c483489fa891",
+      "acceptedAt": "2026-11-28T05:13:04.959Z",
       "scheduleDetails": [
         "November 2026 Ranked Season: The November 2026 ranked season begins October 31, 2026, at 12:05 p.m. PT (19:05 UTC) and ends on November 30, 2026, at 12:00 p.m. PT (20:00 UTC).",
         "November 2026 Ranked Season: Premier Draft: Reality Fracture | Player Draft | 9/29/2026 | 12/1/2026 |",
@@ -282,6 +282,46 @@
         "Arena Limited Championship Qualifier 4 (November 27–29)",
         "Reality Fracture Pick-Two Draft Extension: We recently announced that Premier Draft: Reality Fracture would be extended. We're pleased to announce that Pick-Two Draft: Reality Fracture will be joining it! Both events will run until December 2.",
         "November Qualifier Format: Magic: The Gathering | Star Trek Sealed: November 14: Best-of-One Qualifier Play-In"
+      ],
+      "detailsTruncated": true
+    },
+    "announcementsNov23": {
+      "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-november-23-2026",
+      "fingerprint": "bc9c9259c5c9d8dbdf16fa458a243bb30d3ec000763e8fb4141c6d5148a286bf",
+      "acceptedAt": "2026-11-28T05:13:04.959Z",
+      "scheduleDetails": [
+        "MTG Arena Announcements – November 23, 2026",
+        "MTG Arena Announcements – November 23, 2026: Arena Limited Championship Qualifier 4, November 27–29",
+        "MTG Arena Announcements – November 23, 2026: Arena Direct for Magic: The Gathering &reg; | Star Trek ™ Sealed, December 4–13",
+        "MTG Arena Announcements – November 23, 2026: Magic: The Gathering | Star Trek Contender Draft, November 23–February 1",
+        "MTG Arena Announcements – November 23, 2026: Flashback Premier Draft: Shadows over Innistrad (Abominable All-Stars), November 23&ndash;30",
+        "MTG Arena Announcements – November 23, 2026: Partial Social Outage (December 1)",
+        "Arena Limited Championship Qualifier 4 (November 27–29)",
+        "Arena Direct for Magic: The Gathering | Star Trek Sealed (December 4–13)",
+        "Magic: The Gathering | Star Trek Contender Draft (November 23–February 1)",
+        "Event Details: Event open : November 23, 2026, at 8 a.m. Pacific (16:00 UTC)",
+        "Event Details: Signup close : February 2, 2027, at 8 a.m. Pacific (16:00 UTC)",
+        "Event Details: Event end : February 2, 2027, at 11 a.m. Pacific (19:00 UTC)"
+      ],
+      "detailsTruncated": true
+    },
+    "limitedQualifierTerms": {
+      "url": "https://magic.wizards.com/en/news/mtg-arena/arena-limited-championship-terms-and-conditions",
+      "fingerprint": "78ebed239157eb495e6425a03b1eeea60503ae6d74534b8f31413b4d33fa1818",
+      "acceptedAt": "2026-11-28T05:13:04.959Z",
+      "scheduleDetails": [
+        "Arena Limited Championship Qualifier November 27–29, 2026",
+        "Arena Limited Championship Qualifier November 27–29, 2026: Start : November 27, 2026, at 8 a.m. Pacific / 1600 UTC",
+        "Arena Limited Championship Qualifier November 27–29, 2026: Signups End : November 30, 2026, at 5 a.m. Pacific / 1300 UTC",
+        "Arena Limited Championship Qualifier November 27–29, 2026: Signups End : November 30, 2026, at 8 a.m. Pacific / 1600 UTC",
+        "Arena Limited Championship Qualifier October 16–18, 2026",
+        "Arena Limited Championship Qualifier October 16–18, 2026: Start : October 16, 2026, at 8 a.m. Pacific / 1500 UTC",
+        "Arena Limited Championship Qualifier October 16–18, 2026: Signups End : October 19, 2026, at 5 a.m. Pacific / 1200 UTC",
+        "Arena Limited Championship Qualifier October 16–18, 2026: Signups End : October 19, 2026, at 8 a.m. Pacific / 1500 UTC",
+        "Arena Limited Championship Qualifier June 5–7, 2026",
+        "Arena Limited Championship Qualifier June 5–7, 2026: Start : June 5, 2026, at 8 a.m. Pacific / 1500 UTC",
+        "Arena Limited Championship Qualifier June 5–7, 2026: Signups End : June 8, 2026, at 8 a.m. Pacific / 1500 UTC",
+        "Arena Limited Championship Qualifier June 5–7, 2026: Signups End : June 8, 2026, at 10 a.m. Pacific / 1700 UTC"
       ],
       "detailsTruncated": true
     }
