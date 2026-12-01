@@ -84,15 +84,15 @@ test('Star Trek Arena Direct export includes its reviewed November 23 cutoff and
   assert.match(calendar, /Matches in progress could finish/);
 });
 
-test('Star Trek Contender exports exact cross-year deadlines and the reviewed entry options', () => {
+test('Star Trek Contender exports the shortened December deadlines and the reviewed entry options', () => {
   const event = data.events.find(event => event.id === 'contender-trk-season');
   const calendar = unfold(createCalendar(event, data.sources[event.sources[0]].url, now));
   assert.match(calendar, /DTSTART:20261123T160000Z\r\n/);
-  assert.match(calendar, /DTEND:20270202T190000Z\r\n/);
-  assert.match(calendar, /Entry closes: Feb 2\\, 2027\\, 4:00 PM UTC/);
+  assert.match(calendar, /DTEND:20261215T190000Z\r\n/);
+  assert.match(calendar, /Entry closes: Dec 15\\, 2026\\, 4:00 PM UTC/);
   assert.match(calendar, /Entry cost: 3\\,000 gems \/ 20\\,000 gold/);
-  assert.match(calendar, /February 1 summary heading/);
-  assert.match(calendar, /URL:https:\/\/magic.wizards.com\/en\/news\/mtg-arena\/announcements-november-23-2026\r\n/);
+  assert.match(calendar, /explicitly changes this event's schedule/);
+  assert.match(calendar, /URL:https:\/\/magic.wizards.com\/en\/news\/mtg-arena\/announcements-november-30-2026\r\n/);
 });
 
 test('December Direct and both Limited Qualifier drafts export distinct exact deadlines', () => {

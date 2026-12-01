@@ -93,17 +93,17 @@
     },
     "news": {
       "url": "https://magic.wizards.com/en/news/mtg-arena",
-      "fingerprint": "476b1c3902871439fc75c79a2cedf978c8c85d10c7b94fc1ed5b1b4f981c7659",
-      "acceptedAt": "2026-11-28T05:13:04.959Z",
+      "fingerprint": "2109a31070776b587b0196d8f01728bb1b73ffea15fa2a12d099f41d4bbfe192",
+      "acceptedAt": "2026-12-01T17:51:09.228Z",
       "links": [
         "https://magic.wizards.com/en/news/mtg-arena/announcements-november-16-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-november-2-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-november-23-2026",
+        "https://magic.wizards.com/en/news/mtg-arena/announcements-november-30-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-november-9-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-october-26-2026",
         "https://magic.wizards.com/en/news/mtg-arena/arena-direct",
-        "https://magic.wizards.com/en/news/mtg-arena/ranked-season",
-        "https://magic.wizards.com/en/news/mtg-arena/star-trek-event-schedule"
+        "https://magic.wizards.com/en/news/mtg-arena/ranked-season"
       ]
     },
     "announcementsOct19": {
@@ -208,21 +208,21 @@
     },
     "rankedSeason": {
       "url": "https://magic.wizards.com/en/news/mtg-arena/ranked-season",
-      "fingerprint": "d5d4e22209365cc8e48a43c56c34e4ecb6b3f45ac85521411ef7c483489fa891",
-      "acceptedAt": "2026-11-28T05:13:04.959Z",
+      "fingerprint": "81f053bd2a30744f3c4e57d66a345c8416e79712b44e3e5edbb7f9628d64e8e2",
+      "acceptedAt": "2026-12-01T17:51:09.228Z",
       "scheduleDetails": [
-        "November 2026 Ranked Season: The November 2026 ranked season begins October 31, 2026, at 12:05 p.m. PT (19:05 UTC) and ends on November 30, 2026, at 12:00 p.m. PT (20:00 UTC).",
-        "November 2026 Ranked Season: Premier Draft: Reality Fracture | Player Draft | 9/29/2026 | 12/1/2026 |",
-        "November 2026 Ranked Season: Premier Draft: Alchemy: Reality Fracture | Player Draft | 10/13/2026 | 11/3/2026 |",
-        "November 2026 Ranked Season: Premier Draft Innistrad: Midnight Hunt | Player Draft | 10/27/2026 | 11/7/2026 |",
-        "November 2026 Ranked Season: Premier Draft: Magic: The Gathering ® | Star Trek ™ | Player Draft | 11/10/2026 | 2/2/2027 |",
-        "November 2026 Ranked Season: Premier Draft: Pioneer Masters | Player Draft | 11/3/2026 | 11/12/2026 |",
-        "November 2026 Ranked Season: Premier Draft: Tarkir: Dragonstorm | Player Draft | 11/13/2026 | 11/22/2026 |",
-        "November 2026 Ranked Season: Premier Draft: Shadows over Innistrad Remastered (Abombinable All-Stars) | Player Draft | 11/23/2026 | 11/30/2026 |",
-        "November 2026 Ranked Season: Pick-Two Draft: Reality Fracture | Player Draft | 9/29/2026 | 11/9/2026 |",
-        "November 2026 Ranked Season: Pick-Two Draft: Magic: The Gathering | Star Trek | Player Draft | 11/10/2026 | 2/2/2027 |",
-        "November 2026 Ranked Season: Quick Draft: Reality Fracture | Bot Draft | 10/27/2026 | 11/6/2026 |",
-        "November 2026 Ranked Season: Quick Draft: Bloomburrow | Bot Draft | 11/7/2026 | 11/18/2026 |"
+        "December 2026 Ranked Season: The December 2026 ranked season begins November 30, 2026, at 12:05 p.m. PT (20:05 UTC) and ends on December 31, 2026, at 12:00 p.m. PT (20:00 UTC).",
+        "December 2026 Ranked Season: Premier Draft: Reality Fracture | Player Draft | 9/29/2026 | 12/2/2026 |",
+        "December 2026 Ranked Season: Premier Draft: Magic: The Gathering ® | Star Trek ™ | Player Draft | 11/10/2026 | 2/2/2027 |",
+        "December 2026 Ranked Season: Premier Draft: Kaldheim | Player Draft | 12/1/2026 | 12/7/2026 |",
+        "December 2026 Ranked Season: Premier Draft: Phyrexia: All Will Be One | Player Draft | 12/8/2026 | 12/14/2026 |",
+        "December 2026 Ranked Season: Premier Draft: Dominaria | Player Draft | 12/15/2026 | 12/21/2026 |",
+        "December 2026 Ranked Season: Premier Draft: Wilds of Eldraine | Player Draft | 12/22/2026 | 12/28/2026 |",
+        "December 2026 Ranked Season: Premier Draft: Theros Beyond Death | Player Draft | 12/29/2026 | 1/4/2027 |",
+        "December 2026 Ranked Season: Pick-Two Draft: Reality Fracture | Player Draft | 9/29/2026 | 12/2/2026 |",
+        "December 2026 Ranked Season: Pick-Two Draft: Magic: The Gathering | Star Trek | Player Draft | 11/10/2026 | 2/2/2027 |",
+        "December 2026 Ranked Season: Quick Draft: Lorwyn Eclipsed | Bot Draft | 11/29/2026 | 12/7/2026 |",
+        "December 2026 Ranked Season: Quick Draft: Magic: The Gathering | Star Trek | Bot Draft | 12/8/2026 | 12/21/2026 |"
       ],
       "detailsTruncated": true
     },
@@ -322,6 +322,26 @@
         "Arena Limited Championship Qualifier June 5–7, 2026: Start : June 5, 2026, at 8 a.m. Pacific / 1500 UTC",
         "Arena Limited Championship Qualifier June 5–7, 2026: Signups End : June 8, 2026, at 8 a.m. Pacific / 1500 UTC",
         "Arena Limited Championship Qualifier June 5–7, 2026: Signups End : June 8, 2026, at 10 a.m. Pacific / 1700 UTC"
+      ],
+      "detailsTruncated": true
+    },
+    "announcementsNov30": {
+      "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-november-30-2026",
+      "fingerprint": "d5ab8443146ffc2f1b6bd9f41712e73f0fc1f21048415451ee7525e9f543d41b",
+      "acceptedAt": "2026-12-01T17:51:09.228Z",
+      "scheduleDetails": [
+        "MTG Arena Announcements – November 30, 2026",
+        "MTG Arena Announcements – November 30, 2026: Arena Direct for Magic: The Gathering &reg; | Star Trek ™ Sealed, December 4–13",
+        "MTG Arena Announcements – November 30, 2026: Partial Social Outage, December 1",
+        "Arena Direct for Magic: The Gathering | Star Trek Sealed (December 4–13)",
+        "Partial Social Outage (December 1)",
+        "Magic: The Gathering | Star Trek Contender Draft (November 23–December 15)",
+        "Event Details: Event open : November 23, 2026, at 8 a.m. Pacific (16:00 UTC)",
+        "Event Details: Signup close : December 15, 2026, at 8 a.m. Pacific (16:00 UTC)",
+        "Event Details: Event end : December 15, 2026, at 11 a.m. Pacific (19:00 UTC)",
+        "December Qualifier Format: Pioneer: December 12: Best-of-One Qualifier Play-In",
+        "December Qualifier Format: Pioneer: December 18: Best-of-Three Qualifier Play-In",
+        "December Qualifier Format: Pioneer: December 19–20: Qualifier Weekend"
       ],
       "detailsTruncated": true
     }

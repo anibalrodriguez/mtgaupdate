@@ -15,10 +15,10 @@ test('optional season rewards keep schedules backward compatible and convert the
   delete withoutRewards.seasonRewards;
   assert.equal(validateSchedule(withoutRewards), withoutRewards);
   const rewards = data.seasonRewards;
-  assert.match(formatDate(rewards.distributedAt, 'America/Los_Angeles', true), /Nov 30, 2026, 12:05 PM PST/);
-  assert.match(formatDate(rewards.distributedAt, 'UTC', true), /Nov 30, 2026, 8:05 PM UTC/);
-  assert.equal(new Date('2026-10-31T20:00:00Z') >= new Date(rewards.distributedAt), false);
-  assert.equal(new Date('2026-11-30T20:05:00Z') >= new Date(rewards.distributedAt), true);
+  assert.match(formatDate(rewards.distributedAt, 'America/Los_Angeles', true), /Dec 31, 2026, 12:05 PM PST/);
+  assert.match(formatDate(rewards.distributedAt, 'UTC', true), /Dec 31, 2026, 8:05 PM UTC/);
+  assert.equal(new Date('2026-12-31T20:04:59Z') >= new Date(rewards.distributedAt), false);
+  assert.equal(new Date('2026-12-31T20:05:00Z') >= new Date(rewards.distributedAt), true);
   const now = new Date('2026-10-19T12:00:00Z');
   assert.deepEqual(groupEvents(data.events, filters, now), groupEvents(withoutRewards.events, filters, now));
 });
@@ -145,7 +145,7 @@ test('Reality Fracture Pick-Two stays discoverable after November 9 without inve
   assert.equal(eventStatus(event, new Date('2026-12-03T20:00:00Z')), 'expired');
   assert.equal(event.start, '2026-09-29');
   assert.equal(event.entryCloses, undefined);
-  assert.match(event.note, /ranked-season table still says November 9/);
+  assert.match(event.note, /December ranked-season table now corroborates/);
 });
 
 test('Star Trek Arena Direct stays open past its summary end and respects the reviewed PST cutoffs', () => {
@@ -189,17 +189,19 @@ test('Star Trek calendar extensions and cross-year events retain date-only bound
   assert.match(playIn.note, /not a confirmed finish date/);
 });
 
-test('Star Trek Contender uses reviewed deadlines rather than its February 1 summary heading', () => {
+test('Star Trek Contender follows the explicit December 15 schedule change over stale February dates', () => {
   const event = data.events.find(event => event.id === 'contender-trk-season');
   assert.equal(eventStatus(event, new Date('2026-11-23T15:59:59Z')), 'upcoming');
   assert.equal(eventStatus(event, new Date('2026-11-23T16:00:00Z')), 'live');
-  const groups = groupEvents(data.events, { category: 'limited', search: 'contender', competitive: true }, new Date('2027-02-02T15:59:59Z'));
+  const groups = groupEvents(data.events, { category: 'limited', search: 'contender', competitive: true }, new Date('2026-12-15T15:59:59Z'));
   assert.deepEqual(groups.current, [event]);
-  assert.equal(eventStatus(event, new Date('2027-02-02T16:00:00Z')), 'entry-closed');
-  assert.equal(eventStatus(event, new Date('2027-02-02T19:00:00Z')), 'expired');
-  assert.match(formatDate(event.entryCloses, 'America/Los_Angeles', true), /Feb 2, 2027, 8:00 AM PST/);
-  assert.match(formatDate(event.end, 'America/Los_Angeles', true), /Feb 2, 2027, 11:00 AM PST/);
-  assert.match(event.note, /December 15 instead; this discrepancy is unresolved/);
+  assert.equal(eventStatus(event, new Date('2026-12-15T16:00:00Z')), 'entry-closed');
+  assert.equal(eventStatus(event, new Date('2026-12-15T19:00:00Z')), 'expired');
+  assert.match(formatDate(event.entryCloses, 'America/Los_Angeles', true), /Dec 15, 2026, 8:00 AM PST/);
+  assert.match(formatDate(event.end, 'America/Los_Angeles', true), /Dec 15, 2026, 11:00 AM PST/);
+  assert.match(event.note, /still-stale December ranked-season table/);
+  assert.equal(eventStatus(event, new Date('2027-02-02T15:59:59Z')), 'expired');
+  assert.deepEqual(groupEvents(data.events, { category: 'limited', search: 'contender' }, new Date('2026-12-16T20:00:00Z')).current, []);
 });
 
 test('December Star Trek Direct remains open beyond its summary dates and closes at the reviewed PST deadlines', () => {
