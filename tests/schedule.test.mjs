@@ -133,7 +133,7 @@ test('competitive filter combines with format and search without promoting confl
   const limited = groupEvents(data.events, { category: 'limited', search: 'sealed', competitive: true }, now);
   assert.deepEqual(limited.upcoming.map(event => event.id), ['direct-fra', 'play-in-bonus', 'direct-eoe', 'direct-trk-collector', 'play-in-bo1-nov', 'play-in-bo3-nov', 'weekend-nov', 'direct-trk-play', 'play-in-bonus-jan']);
   assert.deepEqual(limited.conflicts.map(event => event.id), []);
-  assert.equal(Object.values(groupEvents(data.events, filters, now)).flat().length, 95);
+  assert.equal(Object.values(groupEvents(data.events, filters, now)).flat().length, 103);
 });
 
 test('Reality Fracture Pick-Two stays discoverable after November 9 without inventing exact times', () => {
@@ -231,6 +231,45 @@ test('Limited Qualifier 4 drafts remain separate through their November 30 entry
   assert.equal(eventStatus(second, new Date('2026-11-30T19:00:00Z')), 'expired');
   assert.equal(first.cost, '25,000 gold / 5,000 gems');
   assert.match(second.cost, /token earned in Draft 1/);
+});
+
+test('December Cube follows its explicit early start and extension without inventing exact cutoffs', () => {
+  const event = data.events.find(event => event.id === 'cube-dec');
+  assert.equal(eventStatus(event, new Date('2026-12-07T20:00:00Z')), 'upcoming');
+  assert.equal(eventStatus(event, new Date('2026-12-08T20:00:00Z')), 'boundary');
+  assert.deepEqual(groupEvents(data.events, { category: 'limited', search: 'cube' }, new Date('2026-12-10T20:00:00Z')).current, [event]);
+  assert.equal(eventStatus(event, new Date('2027-01-12T20:00:00Z')), 'boundary');
+  assert.equal(eventStatus(event, new Date('2027-01-13T20:00:00Z')), 'expired');
+  assert.equal(event.entryCloses, undefined);
+});
+
+test('Standard Rampage remains open past its heading and closes at the detailed PST deadlines', () => {
+  const event = data.events.find(event => event.id === 'standard-rampage');
+  assert.equal(eventStatus(event, new Date('2026-12-11T15:59:59Z')), 'upcoming');
+  assert.equal(eventStatus(event, new Date('2026-12-11T16:00:00Z')), 'live');
+  assert.deepEqual(groupEvents(data.events, { category: 'constructed', search: 'rampage' }, new Date('2026-12-25T15:59:59Z')).current, [event]);
+  assert.equal(eventStatus(event, new Date('2026-12-25T16:00:00Z')), 'entry-closed');
+  assert.equal(eventStatus(event, new Date('2026-12-25T19:00:00Z')), 'expired');
+  assert.match(formatDate(event.entryCloses, 'America/Los_Angeles', true), /Dec 25, 2026, 8:00 AM PST/);
+});
+
+test('2027 competitive events are discoverable with separate Top Cut and tentative Limited dates', () => {
+  const now = new Date('2027-01-16T20:00:00Z');
+  const proTour = groupEvents(data.events, { category: 'constructed', search: 'pro tour qualifier', competitive: true }, now);
+  assert.deepEqual(proTour.current.map(event => event.id), ['pro-tour-qualifier-2027-1']);
+  assert.deepEqual(proTour.upcoming.map(event => event.id), ['pro-tour-qualifier-2027-1-top-cut']);
+  const limited = groupEvents(data.events, { category: 'limited', search: 'tentative', competitive: true }, now);
+  assert.equal(limited.upcoming.length, 6);
+  for (const event of limited.upcoming) {
+    assert.match(event.note, /Tentative working-roadmap dates, subject to change/);
+    assert.equal(event.entryCloses, undefined);
+    assert.equal(event.match, undefined);
+    assert.equal(event.cost, undefined);
+  }
+  const crossMonth = limited.upcoming.find(event => event.id === 'limited-qualifier-2027-3');
+  assert.equal(eventStatus(crossMonth, new Date('2027-07-31T20:00:00Z')), 'scheduled');
+  assert.equal(eventStatus(crossMonth, new Date('2027-08-01T20:00:00Z')), 'boundary');
+  assert.equal(eventStatus(crossMonth, new Date('2027-08-02T20:00:00Z')), 'expired');
 });
 
 test('invalid dates, duplicate IDs, unsafe source URLs, and invalid cutoffs fail explicitly', () => {
