@@ -133,7 +133,7 @@ test('competitive filter combines with format and search without promoting confl
   const limited = groupEvents(data.events, { category: 'limited', search: 'sealed', competitive: true }, now);
   assert.deepEqual(limited.upcoming.map(event => event.id), ['direct-fra', 'play-in-bonus', 'direct-eoe', 'direct-trk-collector', 'play-in-bo1-nov', 'play-in-bo3-nov', 'weekend-nov', 'direct-trk-play', 'play-in-bonus-jan']);
   assert.deepEqual(limited.conflicts.map(event => event.id), []);
-  assert.equal(Object.values(groupEvents(data.events, filters, now)).flat().length, 103);
+  assert.equal(Object.values(groupEvents(data.events, filters, now)).flat().length, 101);
 });
 
 test('Reality Fracture Pick-Two stays discoverable after November 9 without inventing exact times', () => {
@@ -253,11 +253,10 @@ test('Standard Rampage remains open past its heading and closes at the detailed 
   assert.match(formatDate(event.entryCloses, 'America/Los_Angeles', true), /Dec 25, 2026, 8:00 AM PST/);
 });
 
-test('2027 competitive events are discoverable with separate Top Cut and tentative Limited dates', () => {
+test('preliminary Pro Tour qualifiers stay unpublished while tentative Limited dates remain discoverable', () => {
   const now = new Date('2027-01-16T20:00:00Z');
   const proTour = groupEvents(data.events, { category: 'constructed', search: 'pro tour qualifier', competitive: true }, now);
-  assert.deepEqual(proTour.current.map(event => event.id), ['pro-tour-qualifier-2027-1']);
-  assert.deepEqual(proTour.upcoming.map(event => event.id), ['pro-tour-qualifier-2027-1-top-cut']);
+  assert.deepEqual(proTour, { current: [], upcoming: [], conflicts: [] });
   const limited = groupEvents(data.events, { category: 'limited', search: 'tentative', competitive: true }, now);
   assert.equal(limited.upcoming.length, 6);
   for (const event of limited.upcoming) {
