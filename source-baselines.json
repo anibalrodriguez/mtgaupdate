@@ -63,13 +63,13 @@
     },
     "direct": {
       "url": "https://magic.wizards.com/en/news/mtg-arena/arena-direct",
-      "fingerprint": "c6917e41862e1026fcada006a8ff03fd8dd534d34cc6042cab7d53b7f7447bb4",
-      "acceptedAt": "2026-11-28T05:13:04.959Z",
+      "fingerprint": "789c24e9ed37b7e6f7114e08393b2fc936ce30acf7fb90786a070bfb270486ca",
+      "acceptedAt": "2026-12-15T21:22:15.203Z",
       "scheduleDetails": [
-        "Arena Direct for Magic: The Gathering® | Star Trek™, December 4–13",
-        "Arena Direct Event Details: Event open: December 4, 2026, at 8 a.m. Pacific (16:00 UTC)",
-        "Arena Direct Event Details: Signup close: December 14, 2026, at 8 a.m. Pacific (16:00 UTC)",
-        "Arena Direct Event Details: Event end: December 14, 2026, at 11 a.m. Pacific (19:00 UTC)"
+        "Arena Direct for Lorwyn Eclipsed, December 18–20",
+        "Arena Direct Event Details: Event open: December 18, 2026, at 8 a.m. Pacific (16:00 UTC)",
+        "Arena Direct Event Details: Signup close: December 21, 2026, at 8 a.m. Pacific (16:00 UTC)",
+        "Arena Direct Event Details: Event end: December 21, 2026, at 11 a.m. Pacific (19:00 UTC)"
       ],
       "detailsTruncated": false
     },
@@ -93,11 +93,11 @@
     },
     "news": {
       "url": "https://magic.wizards.com/en/news/mtg-arena",
-      "fingerprint": "483b48feabfa60f77f6974b77de5cc918f21798b96280879893b145e73c40be0",
-      "acceptedAt": "2026-12-14T04:46:34.469Z",
+      "fingerprint": "84ee317b8da15e7c88770f2b635a79ab2a951132e1321972fa59267e941fe2ee",
+      "acceptedAt": "2026-12-15T21:22:15.203Z",
       "links": [
+        "https://magic.wizards.com/en/news/mtg-arena/announcements-december-14-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-december-7-2026",
-        "https://magic.wizards.com/en/news/mtg-arena/announcements-november-23-2026",
         "https://magic.wizards.com/en/news/mtg-arena/announcements-november-30-2026",
         "https://magic.wizards.com/en/news/mtg-arena/arena-direct",
         "https://magic.wizards.com/en/news/mtg-arena/arena-powered-cube-draft",
@@ -138,21 +138,21 @@
     },
     "directTerms": {
       "url": "https://magic.wizards.com/en/news/mtg-arena/arena-direct-terms-and-conditions",
-      "fingerprint": "d1c36015e468956b90bb8bc6a133b53f311abcc020a163c7f1538f5d1d2093b3",
-      "acceptedAt": "2026-11-28T05:13:04.959Z",
+      "fingerprint": "3e5a1954046462aec901a306e806f029a6233e212c7a642140a976a0826afca5",
+      "acceptedAt": "2026-12-15T21:22:15.203Z",
       "scheduleDetails": [
-        "Arena Direct for Magic: The Gathering® | Star Trek™ Play Booster Boxes (December 4–13)",
-        "Arena Direct for Magic: The Gathering® | Star Trek™ Play Booster Boxes (December 4–13): Start : December 4, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Arena Direct for Magic: The Gathering® | Star Trek™ Play Booster Boxes (December 4–13): Signups End : December 14, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Arena Direct for Magic: The Gathering® | Star Trek™ Play Booster Boxes (December 4–13): Event End : December 14, 2026, at 11 a.m. Pacific / 19:00 UTC",
+        "Arena Direct for Lorwyn Eclipsed Play Booster Boxes (December 18–20)",
+        "Arena Direct for Lorwyn Eclipsed Play Booster Boxes (December 18–20): Start : December 18, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Arena Direct for Lorwyn Eclipsed Play Booster Boxes (December 18–20): Signups End : December 21, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Arena Direct for Lorwyn Eclipsed Play Booster Boxes (December 18–20): Event End : December 21, 2026, at 11 a.m. Pacific / 19:00 UTC",
+        "Magic: The Gathering® | Star Trek™ Sealed (December 4–13)",
+        "Magic: The Gathering® | Star Trek™ Sealed (December 4–13): Start : December 4, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Magic: The Gathering® | Star Trek™ Sealed (December 4–13): Signups End : December 14, 2026, at 8 a.m. Pacific / 16:00 UTC",
+        "Magic: The Gathering® | Star Trek™ Sealed (December 4–13): Event End : December 14, 2026, at 11 a.m. Pacific / 19:00 UTC",
         "Magic: The Gathering® | Star Trek™ Sealed (November 13–22)",
         "Magic: The Gathering® | Star Trek™ Sealed (November 13–22): Start : November 13, 2026, at 8 a.m. Pacific / 16:00 UTC",
         "Magic: The Gathering® | Star Trek™ Sealed (November 13–22): Signups End : November 23, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Magic: The Gathering® | Star Trek™ Sealed (November 13–22): Event End : November 23, 2026, at 11 a.m. Pacific / 19:00 UTC",
-        "Edge of Eternities Sealed (November 6–8)",
-        "Edge of Eternities Sealed (November 6–8): Start : November 6, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Edge of Eternities Sealed (November 6–8): Signups End : November 9, 2026, at 8 a.m. Pacific / 16:00 UTC",
-        "Edge of Eternities Sealed (November 6–8): Event End : November 9, 2026, at 11 a.m. Pacific / 19:00 UTC"
+        "Magic: The Gathering® | Star Trek™ Sealed (November 13–22): Event End : November 23, 2026, at 11 a.m. Pacific / 19:00 UTC"
       ],
       "detailsTruncated": true
     },
@@ -348,8 +348,8 @@
     },
     "announcementsDec7": {
       "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-december-7-2026",
-      "fingerprint": "553d419335411dc95a469c960671bc80bbf83d3cb862c7cdeb9f2642b876e97c",
-      "acceptedAt": "2026-12-14T04:46:34.469Z",
+      "fingerprint": "8a53401aaf88548c8848d459ad85cf640cdfbce274cd1d8de39d965f6e15aead",
+      "acceptedAt": "2026-12-15T21:22:28.488Z",
       "scheduleDetails": [
         "MTG Arena Announcements – December 7, 2026",
         "MTG Arena Announcements – December 7, 2026: Arena Direct for Magic: The Gathering &reg; | Star Trek ™ Sealed, December 4–13",
@@ -377,6 +377,26 @@
         "Arena Limited Championship Qualifiers Return: 2027 ALCQ #4 | September 24–26, 2027 |",
         "Arena Limited Championship Qualifiers Return: 2027 ALCQ #5 | November 12–14, 2027 |",
         "Arena Limited Championship Qualifiers Return: 2027 ALCQ #6 | December 17–19, 2027 |"
+      ],
+      "detailsTruncated": false
+    },
+    "announcementsDec14": {
+      "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-december-14-2026",
+      "fingerprint": "a4a78645662a704055db00a6c3bbaace9dcf3fdb173f70d17c083bc95f127b9e",
+      "acceptedAt": "2026-12-15T21:22:15.203Z",
+      "scheduleDetails": [
+        "MTG Arena Announcements – December 14, 2026",
+        "MTG Arena Announcements – December 14, 2026: Winter Sale, December 15–January 1",
+        "MTG Arena Announcements – December 14, 2026: Champion Decks: Standard, December 10–January 12",
+        "MTG Arena Announcements – December 14, 2026: Arena Direct for Lorwyn Eclipsed Sealed, December 18–20",
+        "MTG Arena Announcements – December 14, 2026: Arena Powered Cube , December 8–January 12",
+        "Winter Sale (December 15–January 1)",
+        "Champion Decks: Standard (December 10–January 12)",
+        "Arena Direct for Lorwyn Eclipsed Sealed (December 18–20)",
+        "Arena Powered Cube (December 8–January 12)",
+        "December Qualifier Format: Pioneer: December 18: Best-of-Three Qualifier Play-In",
+        "December Qualifier Format: Pioneer: December 19–20: Qualifier Weekend",
+        "December Season Rewards: Players will receive their rewards for the December 2026 season at the start of the January 2027 ranked season (12:05 p.m. PT on December 31, 2026)."
       ],
       "detailsTruncated": false
     }

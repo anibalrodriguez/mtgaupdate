@@ -111,6 +111,19 @@ test('December Direct and both Limited Qualifier drafts export distinct exact de
   }
 });
 
+test('Lorwyn Direct export keeps the extended deadlines and disputed gem rewards explicit', () => {
+  const event = data.events.find(event => event.id === 'direct-ecl');
+  const calendar = unfold(createCalendar(event, data.sources[event.sources[0]].url, now));
+  assert.match(calendar, /DTSTART:20261218T160000Z\r\n/);
+  assert.match(calendar, /DTEND:20261221T190000Z\r\n/);
+  assert.match(calendar, /Entry closes: Dec 21\\, 2026\\, 4:00 PM UTC/);
+  assert.match(calendar, /Match structure: BO1/);
+  assert.match(calendar, /Entry cost: 6\\,000 gems/);
+  assert.match(calendar, /Gem rewards are disputed/);
+  assert.match(calendar, /2\\,700\/5\\,400\/8\\,100/);
+  assert.match(calendar, /3\\,600\/7\\,200\/10\\,800/);
+});
+
 test('text escaping, UTF-8 folding, and CRLF endings preserve content without injected properties', () => {
   const name = 'Draft, sealed; café 漢字 🧙\\test\r\nBEGIN:VEVENT ' + 'é'.repeat(100);
   const calendar = createCalendar({ ...data.events[0], name }, source, now);

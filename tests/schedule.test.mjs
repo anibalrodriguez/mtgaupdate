@@ -131,7 +131,7 @@ test('competitive filter combines with format and search without promoting confl
   assert.equal(groups.upcoming.some(event => event.id === 'quick-aetherdrift'), false);
   assert.deepEqual(groups.conflicts.map(event => event.id), ['contender']);
   const limited = groupEvents(data.events, { category: 'limited', search: 'sealed', competitive: true }, now);
-  assert.deepEqual(limited.upcoming.map(event => event.id), ['direct-fra', 'play-in-bonus', 'direct-eoe', 'direct-trk-collector', 'play-in-bo1-nov', 'play-in-bo3-nov', 'weekend-nov', 'direct-trk-play', 'play-in-bonus-jan']);
+  assert.deepEqual(limited.upcoming.map(event => event.id), ['direct-fra', 'play-in-bonus', 'direct-eoe', 'direct-trk-collector', 'play-in-bo1-nov', 'play-in-bo3-nov', 'weekend-nov', 'direct-trk-play', 'direct-ecl', 'play-in-bonus-jan']);
   assert.deepEqual(limited.conflicts.map(event => event.id), []);
   assert.equal(Object.values(groupEvents(data.events, filters, now)).flat().length, 101);
 });
@@ -212,6 +212,17 @@ test('December Star Trek Direct remains open beyond its summary dates and closes
   assert.equal(eventStatus(event, new Date('2026-12-14T16:00:00Z')), 'entry-closed');
   assert.equal(eventStatus(event, new Date('2026-12-14T19:00:00Z')), 'expired');
   assert.match(formatDate(event.entryCloses, 'America/Los_Angeles', true), /Dec 14, 2026, 8:00 AM PST/);
+});
+
+test('Lorwyn Direct stays open beyond its headline and respects the reviewed December 21 deadlines', () => {
+  const event = data.events.find(event => event.id === 'direct-ecl');
+  assert.equal(eventStatus(event, new Date('2026-12-18T15:59:59Z')), 'upcoming');
+  assert.equal(eventStatus(event, new Date('2026-12-18T16:00:00Z')), 'live');
+  assert.deepEqual(groupEvents(data.events, { category: 'limited', search: 'lorwyn eclipsed sealed', competitive: true }, new Date('2026-12-21T15:59:59Z')).current, [event]);
+  assert.equal(eventStatus(event, new Date('2026-12-21T16:00:00Z')), 'entry-closed');
+  assert.equal(eventStatus(event, new Date('2026-12-21T19:00:00Z')), 'expired');
+  assert.match(formatDate(event.entryCloses, 'America/Los_Angeles', true), /Dec 21, 2026, 8:00 AM PST/);
+  assert.match(formatDate(event.end, 'America/Los_Angeles', true), /Dec 21, 2026, 11:00 AM PST/);
 });
 
 test('Limited Qualifier 4 drafts remain separate through their November 30 entry and match cutoffs', () => {
